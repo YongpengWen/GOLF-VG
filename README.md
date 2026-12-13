@@ -1,6 +1,6 @@
 # GOLF-VG
 
-**Not All Cues Are Equal: Language-Driven Fusion and Geometry-Anchored Semantic Mining for RGB-T Visual Grounding**
+**Not All Cues Are Equal: Learning to Prioritize Visual and Linguistic Information for RGB-T Visual Grounding**
 
 [![Python](https://img.shields.io/badge/Python-3.8-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.0.1-EE4C2C?logo=pytorch&logoColor=white)](https://pytorch.org/)
